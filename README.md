@@ -13,6 +13,8 @@ Developed an interactive Power BI financial dashboard to analyze and visualize m
 
 Key Technical Steps & Implementation:
 
+Data Source: Public municipal budget data sourced from OffenerHaushalt.at
+
 Data Ingestion & Preparation: Processed raw municipal financial records containing multiple relational dimensions (such as Ansatz, Konto-Grp, and Mvag hierarchies).
 
 Data Modeling & Structuring: Built star-schema relationships within Power BI to handle text-based financial codes and numeric transaction amounts.
